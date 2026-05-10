@@ -1,25 +1,75 @@
-Hi, I’m a Lead Software Engineer with around 14 years of experience in backend and enterprise application development, with the last 4.5 years at OpenText.
+Hi, I’m a Lead Software Engineer with around 14 years of experience in backend and enterprise application development, including the last 4.5 years at OpenText.
+My core expertise is in designing and developing scalable backend systems using Java and Spring Boot, primarily in microservices-based enterprise platforms running on Kubernetes.
+Currently, I work on a B2B Supply Chain and EDI processing platform that enables document exchange and integration between trading partners, ERP systems, and enterprise applications. My role is primarily focused on backend architecture, designing new platform components, and developing reusable services/frameworks that can be leveraged across multiple customer integrations.
+Over the years, I have designed and developed several key platform components, including:
 
-My primary expertise is in designing and building scalable backend systems using Java and Spring Boot, with strong exposure to microservices architecture, Kubernetes-based deployments, and CI/CD-driven engineering practices.
 
-Currently, I work on a B2B supply chain and EDI processing platform where I’m mainly responsible for designing and developing various platform components. This includes building new microservices, designing reusable backend frameworks, and implementing new features in existing applications based on customer and business requirements.
+A throttling module to control request and document processing rates for downstream systems
 
-A major part of my work involves EDI and ERP integration systems. Along with core EDI adapter services, we also develop ERP extension applications that help customers fine-tune and customize ERP behavior for specific business workflows and document-processing requirements.
 
-One area I’ve worked extensively on is designing modular and scalable adapter architectures. Instead of building large monolithic services, we follow a highly configurable microservices approach with reusable runtimes and dynamically pluggable business logic. This has helped improve scalability, maintainability, and onboarding speed for enterprise customers.
+Retry and audit frameworks for reliable processing, failure recovery, and end-to-end traceability
 
-Technically, I’m comfortable working across:
+
+A configurable external service integration module supporting dynamic endpoints, authentication mechanisms, headers, and request transformation
+
+
+A reusable FaaS-style runtime application used by ERP adapter services, where business logic can be dynamically plugged into a common execution framework
+
+
+An email-to-EDI extraction service that processes inbound emails and extracts business documents and attachments for downstream EDI workflows
+
+
+Multiple microservices for routing, validation, transformation, orchestration, and partner-specific processing
+
+
+A significant part of the platform architecture is based on configurable itinerary-driven workflows, where processing pipelines are dynamically assembled based on customer requirements instead of being hardcoded. This helps us support multiple ERP systems, EDI standards, and tenant-specific customizations in a scalable and maintainable way.
+I’ve also been involved in:
+
+
+Microservices design
+
+
+REST API development
+
+
+Kubernetes deployments
+
+
+CI/CD pipelines
+
+
+Design patterns and reusable framework development
+
+
+Performance optimization
+
+
+Fault-tolerant distributed system design
+
+
+Technically, I primarily work with:
+
 
 Java
+
+
 Spring Boot
-REST APIs
-Microservices
-Kubernetes
+
+
+JavaScript
+
+
 Docker
-CI/CD pipelines
-Design patterns
-Distributed systems concepts
 
-I also actively keep myself updated with AI-related advancements and how AI-assisted capabilities can improve enterprise platforms and developer productivity.
 
-At this stage, I’m looking for backend engineering opportunities where I can contribute to system design, scalable architecture, and platform engineering while continuing to work on technically strong backend systems.
+Kubernetes
+
+
+CI/CD tools
+
+
+Messaging and integration patterns
+
+
+I also actively follow AI-related advancements and explore how AI-assisted capabilities can improve enterprise workflows and engineering productivity.
+Currently, I’m looking for backend engineering opportunities where I can contribute to scalable platform development, architecture design, and enterprise backend systems.
