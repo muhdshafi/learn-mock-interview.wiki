@@ -1,4 +1,4 @@
-```md id="principal-architect-followups"
+
 # Principal Engineer / Architect Interview – Expected Follow-Up Questions
 
 For a Principal Engineer / Architect interview, your introduction is strong because it naturally opens doors into:
@@ -362,5 +362,3 @@ It is:
 
 That is what you should emphasize repeatedly.
 
----
-```
